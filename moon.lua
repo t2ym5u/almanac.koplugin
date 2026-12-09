@@ -96,7 +96,7 @@ end
 -- calendar day shows its phase), otherwise the crescent/gibbous in between.
 function M.phaseName(t, window)
     window = window or 43200
-    for _i, ev in ipairs(M.eventsBetween(t - window, t + window)) do
+    for _i, ev in ipairs(M.eventsBetween(t - window, t + window)) do -- luacheck: ignore 512 (the first event, if any)
         return ev.kind
     end
     local _age, _illum, frac = M.ageAt(t)

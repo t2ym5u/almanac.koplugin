@@ -120,6 +120,8 @@ end
 -- ---------------------------------------------------------------------------
 
 local AlmanacScreen = ScreenBase:extend{
+    -- Nothing here follows the shared Display setting: no "Display" entry.
+    display_menu = false,
     vertical_align = "top",
 }
 
